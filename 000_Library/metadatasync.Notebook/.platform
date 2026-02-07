@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "metadataSync",
+    "description": "Metadata syncer for Excel to Delta tables"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "412b73c4-eb47-43f4-9162-bfb2c249605d"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "130_DataQuality",
+    "description": "Data quality checks for ingest and other layers"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d5d0f30a-7c3c-4a7b-9b1f-7b54fd2b0f92"
+  }
+}

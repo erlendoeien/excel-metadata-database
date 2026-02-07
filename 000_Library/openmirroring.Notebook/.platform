@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "openMirroring",
+    "description": "Open Mirroring client for syncing data to Delta tables"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "da77ab71-cdc8-411e-8644-7b196aff70ad"
+  }
+}

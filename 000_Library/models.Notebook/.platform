@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "models",
+    "description": "Pydantic models for metadata-driven ELT pipeline"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "fdff3cd3-f821-4b60-ac68-7b9a90d94638"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "ServingMLV",
+    "description": "Generate 300_Serving materialized lake views"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c6a8d833-0bcb-48dd-9a2b-4fdfdfe0b0a7"
+  }
+}

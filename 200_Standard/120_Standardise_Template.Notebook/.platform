@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "120_Standardise_Template",
+    "description": "Standardise per-table template with MLV output"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3a1f3c8a-6d6a-4e58-9a12-6d0f1e0e8a7d"
+  }
+}

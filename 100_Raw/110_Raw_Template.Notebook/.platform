@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "110_Raw_Template",
+    "description": "Raw layer template for per-table ingestion"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b8c7a6d1-fc3b-4a26-a3df-8cf8b00b5a53"
+  }
+}

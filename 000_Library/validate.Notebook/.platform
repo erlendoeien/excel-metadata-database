@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "validate",
+    "description": "Validation library module for metadata-driven ELT pipeline"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c6acbf15-8bba-4d19-ac8d-e573ee66419c"
+  }
+}

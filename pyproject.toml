@@ -1,0 +1,26 @@
+[project]
+name = "excel-metadata-demo"
+version = "1.0.0"
+description = "Excel metadata-driven ELT pipeline for Microsoft Fabric"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.0.0",
+    "openpyxl>=3.1.0",
+    "pandas>=2.0.0",
+    "azure-storage-file-datalake>=12.19.0",
+    "azure-identity>=1.15.0",
+    "requests>=2.31.0",
+    "sqlalchemy>=2.0.0",
+    "pyodbc>=5.0.0",
+    "ms-fabric-cli>=1.0.0",
+    "pyarrow>=14.0.0",
+    "python-dotenv>=1.0.0",
+    "azure-keyvault-secrets>=4.7.0",
+]
+
+[project.scripts]
+excel-setup = "excel_setup:main"
+sql-schema = "sql_schema:main"
+sync-metadata = "sync_metadata:main"
+test-scripts = "test_scripts:main"
+setup-keyvault = "setup_keyvault:main"

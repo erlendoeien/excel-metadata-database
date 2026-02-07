@@ -1,0 +1,15 @@
+[
+  {
+    "name": "metadata",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/metadata",
+        "itemId": "c017ea1b-b591-b319-43b9-9d8aa0ca92a3",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "MountedRelationalDatabase"
+      }
+    }
+  }
+]

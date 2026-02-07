@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "200_Standard",
+    "description": "Standardise raw data into curated layer"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c4d8b4c6-0d2b-4f05-9c2c-8c75b58a1e95"
+  }
+}

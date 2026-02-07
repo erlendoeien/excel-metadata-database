@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "Utils",
+    "description": "Loads library notebooks via %run"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "68c54fcb-144f-4c84-a4aa-b3afca857fa5"
+  }
+}

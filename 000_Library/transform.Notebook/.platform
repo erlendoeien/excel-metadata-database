@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "transform",
+    "description": "Transformation library module for metadata-driven ELT pipeline"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "952006a7-6f83-4903-9e8d-ba4e3fcc6586"
+  }
+}
